@@ -1,6 +1,6 @@
 # memsys3 - Sistema de Memoria para AI Agents
 
-> Sistema replicable de gestión de contexto para optimizar el trabajo con AI Development Agents
+> Sistema replicable de gestión de contexto para optimizar el trabajo con AI Agents
 
 **memsys3** proporciona contexto compacto y relevante a tus AI agents, evitando que cada sesión nueva gaste miles de tokens repitiendo la misma información.
 
