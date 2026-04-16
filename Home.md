@@ -11,6 +11,7 @@
 - **Workflow sencillo pero flexible** — 3 prompts para el día a día (empezar, trabajar, acabar)
 - **Deploy y actualización triviales** — un comando para instalar, un comando para actualizar
 - **Human in the loop** — tú decides cuándo empezar y acabar sesión, cuándo compilar contexto, cuándo actualizar. El sistema no hace nada sin ti
+- **Límites de contexto configurables** — diseñado respetando los límites reales de las herramientas (2K líneas, 25K tokens por lectura), con rotación y archivado automático cuando crece
 
 ## Quick Start
 
