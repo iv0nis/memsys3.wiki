@@ -2,14 +2,15 @@
 
 > Sistema replicable de gestión de contexto para optimizar el trabajo con AI Agents
 
-**memsys3** proporciona contexto compacto y relevante a tus AI agents, evitando que cada sesión nueva gaste miles de tokens repitiendo la misma información.
+**memsys3** es una sola carpeta que se añade a tu proyecto y gestiona la memoria de tus AI agents entre sesiones.
 
-## Qué hace
+## Por qué memsys3
 
-- Compila todo el conocimiento del proyecto en un único archivo (~3K tokens)
-- Preserva decisiones, aprendizajes y gotchas entre sesiones
-- Escala automáticamente (rotación + archivado inteligente)
-- Funciona con cualquier modelo de IA (Claude, Gemini, Codex, etc.)
+- **Una sola carpeta** — sin base de datos, sin servidor, sin dependencias. Copias `memsys3/` y funciona
+- **Agnóstico** — funciona con cualquier modelo de IA (Claude, Gemini, Codex, etc.)
+- **Workflow sencillo pero flexible** — 3 prompts para el día a día (empezar, trabajar, acabar)
+- **Deploy y actualización triviales** — un comando para instalar, un comando para actualizar
+- **Human in the loop** — tú decides cuándo empezar y acabar sesión, cuándo compilar contexto, cuándo actualizar. El sistema no hace nada sin ti
 
 ## Quick Start
 
