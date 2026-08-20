@@ -1,12 +1,13 @@
 ## memsys3
 
 - [[Home]]
-- [[Prompts Reference]]
-- [[Workflow]]
-- [[Agents]]
+
+## Documentación
+
+- [memsys3.org](https://memsys3.org)
+- [README](https://github.com/iv0nis/memsys3#readme)
 
 ## Links
 
-- [Web oficial](https://memsys3.org)
 - [Repositorio](https://github.com/iv0nis/memsys3)
 - [Releases](https://github.com/iv0nis/memsys3/releases)
